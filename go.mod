@@ -3,7 +3,7 @@ module github.com/ArasanDev/yt
 go 1.26.2
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/term v0.46.0
 )
